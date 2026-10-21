@@ -52,7 +52,7 @@ function Nav() {
       <a className="logo" href="#top">extengen</a>
       <nav>{links.map(([t, h]) => <a key={h} href={h}>{t}</a>)}</nav>
       <div className="nav-cta">
-        <a className="pill white" href="#">GitHub</a>
+        <a className="pill white" href="#">Login</a>
         <a className="pill dark" href="#start">Get started</a>
       </div>
     </header>
